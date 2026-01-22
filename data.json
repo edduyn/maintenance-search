@@ -1,0 +1,191 @@
+[
+  {
+    "id": 3,
+    "work_order_number": "CAAFA",
+    "registration": "N196CP",
+    "squawk_number": "1",
+    "squawk_description": "Radios were intermittently garbled on both radios.  Attempted several",
+    "corrective_action": "5-6-25 MACOS: Could not duplicate malfunction on ground after extensive testing. Tested aircraft radios with customer in aircraft and still could not duplicate reported malfunction. No further action taken at this time. No logbook entry issued as no maintenance actions were performed. 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 05/07/2025 Reg No:N196CP Serial No: T20609136 W.O.:CAAFA Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 1",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 17,
+    "work_order_number": "CL4CB",
+    "registration": "N659NR",
+    "squawk_number": "1",
+    "squawk_description": "Install Radar",
+    "corrective_action": "See Task/Inspection Sheets 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 10/16/2025 Reg No:N659NR Serial No: PENDING W.O.:CL4CB Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 1",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 8,
+    "work_order_number": "CQAZA",
+    "registration": "N488RJ",
+    "squawk_number": "1",
+    "squawk_description": "GoGo C1 Upgrade",
+    "corrective_action": "During pre installation evaluation of aircraft it was noted that the ATG processor and rack were not installed. Notified customer of findings. Customer procured a ATG Processor and rack. ATG PN: P15864-001 SN: 1586411889. Customer installed newly procured rack and provided newly procured ATG to Duncan Aviation. Removed GoGo ACM (PN: P14126 SN: 1412610587). Installed new GoGo Business Aviation C1 LRU (PN: P62000-001 SN: 6200000100487) in existing GoGo Rack vacated by the ATG LRU, new Connector (PN: P14429 SN: NSN), and new Back Shell (PN: M85049/49-2-12N SN: NSN) in accordance with GoGo Business Aviation C1 Installation Manual, Document Number D62000-500, Revision E, dated July 31, 2025. All work performed IAW STC ST01117DE. Electrical aspects of this alteration were accomplished in accordance with above listed GoGo Business Aviation C1 Installation Manual. Structural aspects of this alteration are deemed minor by Duncan Aviation. All equipment is mounted in standard avionics locations with similar weights. The system was ground function tested satisfactorily in accordance with above listed GoGo Business Aviation C1 Installation Manual Section 46.40.60 subsection 6.10, no defects noted at this time. Continued on page 2 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 11/06/2025 Reg No:N488RJ Serial No: PENDING W.O.:CQAZA Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 2",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 12,
+    "work_order_number": "CR6CA",
+    "registration": "N56HS",
+    "squawk_number": "1",
+    "squawk_description": "91.411/413/RVSM Checks",
+    "corrective_action": "12-09-2025:(SMIKZ) Completed the 24 month certification of the static pressure system and the transponder system. The aircraft's altimeter system(s), static system(s), automatic pressure altitude reporting system(s) tests and inspections required by Title 14 CFR Part 91.411, and the transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 ADDU P/N: 9D-80130-1 S/N: 26067 #2 ADDU P/N: 9D-80130-1 S/N: 24015 Stand-by Altimeter P/N: 2D540(50B700) S/N: 105 #1 Transponder P/N: 9029000-40000 S/N: LXE00486 #2 Transponder P/N: 9029000-40000 S/N: LXE13965 The Above Listed Equipment tested to 51,000 Feet on 12-09-2025. RVSM Information: Learjet STC ST01050SE-D Instructions for Continued Airworthiness for Learjet 55/55B/55C Airplanes Qualified for Operations in RVSM Airspace. Customer to Perform Section 2.1.5 : Autopilot (Altitude Hold) Performance Test. All Work performed IAW Customers FAR Part 135 requirements. Continued on page 2 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 11/19/2025 Reg No:N56HS Serial No: PENDING W.O.:CR6CA Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 2",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 13,
+    "work_order_number": "CR6CA",
+    "registration": "N56HS",
+    "squawk_number": "2",
+    "squawk_description": "91.207 ELT Inspection",
+    "corrective_action": "12-09-2025: (SMIKZ) Performed the test/inspection of the ELT IAW the C406-1 Series Emergency Locator Transmitter Description, Operation, Installation and Maintenance Manual. The above test/inspection meets the FAR 91.207 requirements. ELT PN: 453-5002-(366), SN: 170-04894 Hex ID 2DC855263CFFBFF Battery PN:452-0133 SN:379969, Battery Expires: FEB 2029. All Work performed IAW Customers Part 135 Requirements.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 14,
+    "work_order_number": "CS1YA",
+    "registration": "N275AM",
+    "squawk_number": "1",
+    "squawk_description": "Standby Electronic Flight Instrument out of calibration",
+    "corrective_action": "12-23-25 MACOS: Fault found during inspections. Performed Calibration Procedure C: Air Data Static Pressure Calibration on Garmin Electronic Flight Instrument G5 P/N:011-03809-00 S/N: 4JQ055578 IAW Section 6.3.7.3 of Garmin G5 Electronic Flight Instrument Part 23 AML STC InstallationManual. See Squawk 2 for return to service.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 15,
+    "work_order_number": "CS1YA",
+    "registration": "N275AM",
+    "squawk_number": "2",
+    "squawk_description": "91.411 & 91.413",
+    "corrective_action": "12-23-25 MACOS: Completed the 24 Month Certification of the Static Pressure System and the Transponder System. The aircraft's Altimeter System(s), Static System(s), Automatic Pressure Altitude Reporting System(s) tests and inspections required by Title 14 CFR Part 91.411, and the Transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 Air Data Computer PN: 011-03094-00 SN: 3KY007106 Electronic Flight Instrument PN: 011-03809-00 SN: 4JQ055578 #1 Transponder PN: 011-03303-01 SN: 3EH029931 The above listed Equipment, Altitude Reporting System(s) Data Correspondence, and aircraft Static System(s) were tested to 20,000 ft. on December 23, 2025.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 9,
+    "work_order_number": "CS9FA",
+    "registration": "N78SH",
+    "squawk_number": "1",
+    "squawk_description": "91.411/413 Checks",
+    "corrective_action": "CRUZA (12/08/2025) Performed 24 month Certification of the Pitot-Static Systems, Air data Systems, and Transponder Systems IAW AFFORDABLE INNOVATIONS: ACCESSIBLE SAFETY STC w/ICA doc# TJJ-MAN-01 Rev.2, Dynon Avionics Pitot/Static Test White Paper doc# 101722-000 Rev B and MODEL A-30 ALTITUDE ENCODER AND MODEL E-01 ELT CONTINUING AIRWORTHINESS REQUIREMENTS doc# CA-1. The Altimeter System and Static System tests and inspections and Automatic Pressure Altitude Reporting System required by 14 CFR 91.411 and the ATC Transponder test and inspection required by 14 CFR Part 91.413 have been performed and found to comply with 14 CFR Part 43, Appendix E and F. #1 Altimeter PN: 100488-001 SN: 002021 #2 Altimeter PN: 10035-011079 SN: 160675 Encoder PN: A-30 SN: 59148 #1 Transponder PN: 153510-000017 SN: 076749 Static System leak check with Encoder Data Correspondence, and all Equipment listed above was tested and inspected to 25,000 feet on 12-08-2025. I certify that this aircraft/appliance has been inspected in accordance with 14 CFR 91.411 and 91.413 inspection and was determined to be safe for flight.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 5,
+    "work_order_number": "CSAZA",
+    "registration": "N426LM",
+    "squawk_number": "1",
+    "squawk_description": "LH pitot tube corrosion and pitting present.",
+    "corrective_action": "12-31-25 MACOS: Fault found during inspections. Removed failed pitot tube PN: PH502 SN: 1522704 and replaced with new, customer-supplied pitot tube PN: PH502 SN: AS07250461. System operational check normal. All work performed IAW instructions contained in Socata TBM Maintenance Manual Chapter 34-11-08. Performed pitot system leak check. Pitot system leak checks were found to comply with AC 43.13-1B Section 12-59. No current United States Airworthiness Directives apply.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 6,
+    "work_order_number": "CSAZA",
+    "registration": "N426LM",
+    "squawk_number": "2",
+    "squawk_description": "RH pitot tube corrosion and pitting present.",
+    "corrective_action": "12-31-25 MACOS: Fault found during inspections. Removed failed pitot tube PN: PH502 SN: 1480108 and replaced with new, customer-supplied pitot tube PN: PH502 SN: AS07250190. System operational check normal. All work performed IAW instructions contained in Socata TBM Maintenance Manual Chapter 34-11-08. Performed pitot system leak check. Pitot system leak checks were found to comply with AC 43.13-1B Section 12-59. No current United States Airworthiness Directives apply.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 7,
+    "work_order_number": "CSAZA",
+    "registration": "N426LM",
+    "squawk_number": "3",
+    "squawk_description": "91.411 & 91.413, RVSM",
+    "corrective_action": "12-31-25 MACOS: Completed the 24 Month Certification of the Static Pressure System and the Transponder System. The aircraft's Altimeter System(s), Static System(s), Automatic Pressure Altitude Reporting System(s) tests and inspections required by Title 14 CFR Part 91.411, and the Transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 Air Data Computer PN: 011-01110-01 SN: 1SW005081 #2 Air Data Computer PN: 011-01110-01 SN: 1SW005086 Electronic Standby Instrument PN: 9200-32500-0021 SN: 2152 #1 Transponder PN: 011-03303-00 SN: 3EH031536 #2 Transponder PN: 011-00779-30 SN: 89120734 Tested the Components listed above to RVSM Standards IAW Socata TBM Maintenance Manual Chapter 34-11-00 Table 503. The above listed Equipment, Altitude Reporting System(s) Data Correspondence, and aircraft Static System(s) were tested to 33,000 ft. on December 31, 2025.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 10,
+    "work_order_number": "CSJ5A",
+    "registration": "N853MB",
+    "squawk_number": "1",
+    "squawk_description": "Troubleshoot Transponder Reporting Incorrect Altitude",
+    "corrective_action": "CRUZA (12/10/2025) Troubleshot the Transponder reporting the incorrect altitude. Hooked up the air data tester and verified the transponder output with the IFR6000 and the transponder built in display by increasing and decreasing altitude by 1500 feet. The PFD, Standby Altimeter and air data tester all read the same altitude while the transponder read approximately 150 feet above applied static. During research, found the transponder gets its altitude information from a Shadin Altitude Blind Encoder. Shadin Altitude Blind Encoder PN 8800-T SN T11080 Informed customer of findings and recommended replacing the Shadin Altitude Blind Encoder. Customer requested a phone conference with their avionics office on 12/11/2025 in the AM. CRUZA (12/11/2025) Contacted Med-Trans avionics in Yuma and discussed the issue with their avionics lead. Came to the conclusion that the Shadin Altitude Blind Encoder is faulty and requires replacement. Contacted the POC at KGXY and over the phone instructed them to perform an electrical test of the Shadin Altitude Blind Encoder by pulling the associated circuit breakers. Verified the transponder is only receiving altitude data from the Shadin Altitude Blind Encoder and not the installed GDC74. Customer to order a replacement Shadin Altitude Blind Encoder and will inform Duncan Aviation to Continued on page 2 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 12/10/2025 Reg No:N853MB Serial No: 7294 W.O.:CSJ5A Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 2",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 11,
+    "work_order_number": "CSJ5A",
+    "registration": "N853MB",
+    "squawk_number": "3",
+    "squawk_description": "Perform 91.411/91.413",
+    "corrective_action": "CRUZA (12/21/2025) Completed the 24 month certification of the static pressure system and the transponder system IAW AS350B2-B3 AMM chapter 34-10-00, 5-1A and Garmin G600/G500 Maintenance Manual doc# 190-00601-05. The aircraft's altimeter system(s), static system(s), automatic pressure altitude reporting system(s) tests and inspections required by Title 14 CFR Part 91.411, and the transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 ADC P/N: 011-00882-11 S/N: 1SY005122 Blind Encoder P/N: 8800-T S/N: T11080 Stand-by Altimeter P/N: MD15-322 S/N: K12-10464 #1 Transponder P/N: 011-00455-60 S/N: 84134533 The above listed equipment, altitude reporting system data correspondence, and aircraft static system were tested to 25,000 feet on 12-21-2025 Work performed IAW customers part 135 requirements.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 4,
+    "work_order_number": "CT9MA",
+    "registration": "N916JB",
+    "squawk_number": "1",
+    "squawk_description": "91.411/91.413/RVSM Checks",
+    "corrective_action": "CRUZA (12/22/2025) Completed the 24 month RVSM certification of the static pressure system and the transponder system IAW Hawker 750/900XP Avionics Systems Manual doc# 523-0808794-401116 section 5.2.4 and 5.2.6, Hawker 900XP AMM chapters 34-10-19 and 34-11-19, and Garmin GI275 MM w/ICA doc# 190-02246-11 Table 3-1. The aircraft's altimeter system(s), static system(s), automatic pressure altitude reporting system(s) tests and inspections required by Title 14 CFR Part 91.411, and the transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 ADC P/N: 822-1109-015 S/N: 1GTPT #2 ADC P/N: 822-1109-015 S/N: 39LKX Stand-by Altimeter P/N: 011-04489-30 S/N: 5MZ124172 Standby Air Data Unit (ESIS) P/N: 27301-01-01 S/N: M023568 #1 Transponder P/N: 622-9210-008 S/N: 3FWPT #2 Transponder P/N: 622-9210-008 S/N: 3FWKH The above listed equipment, altitude reporting system data correspondence, and aircraft static system were tested to 45,000 feet on 12-24-2025 RVSM checks performed IAW Hawker/Beechcraft RVSM Data Package and SB 34-3110.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 16,
+    "work_order_number": "CTCJA",
+    "registration": "N240CP",
+    "squawk_number": "1",
+    "squawk_description": "Enable \"Pilot Flight ID Entry\" option on transponder.",
+    "corrective_action": "12-22-25 MACOS: Enabled \"Pilot Flight ID Entry\" option on Garmin GTX345R transponder. System operational check normal. All work performed IAW instructions contained in Garmin GTX3XX Part 23 AML STC Installation Manual.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 19,
+    "work_order_number": "CU56A",
+    "registration": "N950KM",
+    "squawk_number": "1",
+    "squawk_description": "91.411/413 Checks",
+    "corrective_action": "CRUZA (01/19/2026) Completed the 24 month certification of the static pressure system and the transponder system IAW PC-12 AMM 12-A-34-11-20-00A-903A-A, and Garmin GI 275 Part 23 AML STC Maintenance Manual 190-02246-11 w/ICA section 5.15.2.3, and Garmin G500/G600 TXi Part 23 AML STC Maintenance Manual w/ICA 190-01717-B1 section 5.16.2.3, and Garmin GTX 33X and GTX 3x5 ADS-B Maintenance Manual w/ICA 190-00734-11 section 4.4 Table 4-1. The aircraft's altimeter system(s), static system(s), automatic pressure altitude reporting system(s) tests and inspections required by Title 14 CFR Part 91.411, and the transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 ADC P/N: 010-01127-01 S/N: 3KY101311 #2 ADC P/N: 010-01127-01 S/N: 3KY101103 Stand-by Altimeter P/N: 010-02326-30 S/N: 5MZ116022 #1 Transponder P/N: 011-03302-00 S/N: 3EG010358 #2 Transponder P/N: 011-00455-60 S/N: 84108688 The above listed equipment, altitude reporting system data correspondence, and aircraft static system were tested to 35,000 feet on 19/JAN/2026.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 20,
+    "work_order_number": "CU56A",
+    "registration": "N950KM",
+    "squawk_number": "2",
+    "squawk_description": "91.207 ELT Inspection",
+    "corrective_action": "CRUZA (01/19/2026) Performed Annual ELT Inspection on Kannad 406 AF (P/N S1821502-02 S/N N0226-0009) ELT was found to comply with CFR 91.207 (d). Operational check normal. No defects noted. All work done IAW ELT KANNAD 406 AF-COMPACT 406 AF-COMPACT (ER) INSTALLATION MANUAL OPERATION MANUAL and PC-12 AMM 12-A-25-63-10-00A-903A-A. Battery P/N: S1820506-01 Battery S/N: 0540 Battery expiration date: 31/OCT/2031 Beacon ID #ADC64-98304-DFA71 No current United States Airworthiness Directives apply.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 1,
+    "work_order_number": "CUCJA",
+    "registration": "N137ZM",
+    "squawk_number": "1",
+    "squawk_description": "91.207 ELT Check",
+    "corrective_action": "LANJU/HUBEM 01/12/26 Customer gain accessed to the Emergency Locator Transmitter. Removed and inspected ELT model number B406-4 PN: 453-5004 SN: 170-01548 for inspection. Found crack along the H channel on the ELT. Informed customer of damaged on ELT, customer agreed to order smart parts exchange and install replacement part and have Duncan perform function test after the install. All worked performed IAW Bombardier Global 5000 BD-700 AMM 25-61-00. LANJU/ HUBEM/ RIERD 01/15/26 Customer received and installed ELT. Inspected ELT model number B406-4 PN: 453-5004 SN: 11323. Inspected ELT and Battery for damages, no damages found. Verified ELT auto program load successfully to N137ZM through the ELT Navigational Interface Unit. Performed Annual ELT Inspection on B406-4 (P/N 453-5004 S/N 11323) ELT was found to comply with CFR 91.207 (d). Operational check normal. No defects noted. Re-installed ELT and ELT closeout panel. All work done IAW Bombardier Global 5000 BD-700 AMM 25-61-00 and 25-61-01. Battery P/N: 452-0133 Battery S/N: 1006582-029 Continued on page 2 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 01/08/2026 Reg No:N137ZM Serial No: PENDING W.O.:CUCJA Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 2",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 2,
+    "work_order_number": "CUCPA",
+    "registration": "N944AL",
+    "squawk_number": "1",
+    "squawk_description": "91.411 & 91.413, RVSM",
+    "corrective_action": "1-9-26 MACOS: Completed the 24 Month Certification of the Static Pressure System and the Transponder System. The aircraft's Altimeter System(s), Static System(s), Automatic Pressure Altitude Reporting System(s) tests and inspections required by Title 14 CFR Part 91.411, and the Transponder tests and inspections required by Title 14 CFR Part 91.413 have been performed and have been found to comply with Title 14 CFR Part 43, Appendices E and F. #1 Air Data Computer PN: 011-03734-40 SN: 4E5000997 #2 Air Data Computer PN: 011-03734-00 SN: 45S003546 Standby Attitude Module PN: 642032-3 SN: H21-10761 #1 Transponder PN: 011-00779-21 SN: 84814014 #2 Transponder PN: 011-03303-00 SN: 3EH029993 Tested the Components listed above to RVSM standards IAW Cirrus Airplane Maintenance Manual Vision SF50 Chapter 34-10Section H. The above listed Equipment, Altitude Reporting System(s) Data Correspondence, and aircraft Static System(s) were tested to 35,000 ft. on January 9, 2026.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 21,
+    "work_order_number": "CUNPA",
+    "registration": "N683SP",
+    "squawk_number": "1",
+    "squawk_description": "\"No GPS position\" message on GTN650.",
+    "corrective_action": "1-14-26 MACOS: Verified fault. Noted GTN650 also has \"DATABASE Terrain database is not installed, is corrupt, or is not valid for this system\" message. GTN650 slightly loose in rack. Tightened GTN650 into rack. \"No GPS position\" message did not resolve. Gained access to back of GPS antenna through overhead interior panel to troubleshoot further. Found GPS antenna cable connector extremely loose on antenna. Tightened GPS antenna cable connector so it is fully seated on GPS antenna. \"No GPS position\" message resolved. Closed overhead interior panel. Updated Terrain database. \"DATABASE Terrain database is not installed, is corrupt, or is not valid for this system\" message resolved. System operational check normal. All work performed IAW instructions contained in Garmin GTN 6XX/7XX Part 23 AML STC Installation Manual.",
+    "created_at": "2026-01-22 19:36:35"
+  },
+  {
+    "id": 18,
+    "work_order_number": "DUNWA",
+    "registration": "N814PS",
+    "squawk_number": "1",
+    "squawk_description": "Assist with EGPWS DBase",
+    "corrective_action": "CRUZA & WATAN - 1/15/2026 Assisted customer with EGPWS database update from v643 to v649 on Mark V EGPWS PN: 965-0976-003 SN: 14992 Customer to perform return to service checks of all effected systems. No logbook entry issued, no further action taken. 01/04/2024Quality Assurance Department Squawk Sheet #WF065-05Date Created: 01/08/2026 Reg No:N814PS Serial No: 5544 W.O.:DUNWA Total # Sub-Sqks 1Squawk 1Sub-Sqk 1 Page 1 of 1",
+    "created_at": "2026-01-22 19:36:35"
+  }
+]
